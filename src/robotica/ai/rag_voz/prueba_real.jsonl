@@ -1,0 +1,108 @@
+{"seq": 1, "hora": "2026-11-06 03:18:53", "evento": "estado", "estado": "escuchando"}
+{"seq": 2, "hora": "2026-11-06 03:19:07", "evento": "estado", "estado": "procesando", "texto": "ponte de pie"}
+{"seq": 3, "hora": "2026-11-06 03:19:07", "evento": "estado", "estado": "ejecutando", "texto": "ponte de pie", "comandos": ["levantarse"]}
+{"seq": 4, "hora": "2026-11-06 03:19:07", "evento": "orden", "estado": "completado", "texto": "ponte de pie", "comandos": ["levantarse"], "modo": "reglas", "fuentes": ["levantarse", "sentarse", "tumbarse"], "acciones": [{"comando": "levantarse", "params": {}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": ["levantarse"], "rechazo": null}}
+{"seq": 5, "hora": "2026-11-06 03:19:07", "evento": "estado", "estado": "escuchando"}
+{"seq": 6, "hora": "2026-11-06 03:19:18", "evento": "estado", "estado": "procesando", "texto": "siéntate"}
+{"seq": 7, "hora": "2026-11-06 03:19:18", "evento": "estado", "estado": "ejecutando", "texto": "siéntate", "comandos": ["sentarse"]}
+{"seq": 8, "hora": "2026-11-06 03:19:18", "evento": "orden", "estado": "completado", "texto": "siéntate", "comandos": ["sentarse"], "modo": "reglas", "fuentes": ["sentarse", "levantarse", "dormir"], "acciones": [{"comando": "sentarse", "params": {}}], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": ["sentarse"], "rechazo": null}}
+{"seq": 9, "hora": "2026-11-06 03:19:18", "evento": "estado", "estado": "escuchando"}
+{"seq": 10, "hora": "2026-11-06 03:19:23", "evento": "estado", "estado": "procesando", "texto": "porque sí"}
+{"seq": 11, "hora": "2026-11-06 03:19:23", "evento": "orden", "estado": "sin_orden", "texto": "porque sí", "comandos": [], "modo": "llm", "fuentes": ["negar_cabeza", "patrullar", "sentarse", "levantarse", "dormir"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 12, "hora": "2026-11-06 03:19:23", "evento": "estado", "estado": "escuchando"}
+{"seq": 13, "hora": "2026-11-06 03:19:26", "evento": "estado", "estado": "procesando", "texto": "puedes sentarte un volando"}
+{"seq": 14, "hora": "2026-11-06 03:19:26", "evento": "estado", "estado": "ejecutando", "texto": "puedes sentarte un volando", "comandos": ["sentarse"]}
+{"seq": 15, "hora": "2026-11-06 03:19:26", "evento": "orden", "estado": "completado", "texto": "puedes sentarte un volando", "comandos": ["sentarse"], "modo": "reglas", "fuentes": ["sentarse", "dormir", "levantarse"], "acciones": [{"comando": "sentarse", "params": {}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": ["sentarse"], "rechazo": null}}
+{"seq": 16, "hora": "2026-11-06 03:19:26", "evento": "estado", "estado": "escuchando"}
+{"seq": 1, "hora": "2026-11-06 03:20:26", "evento": "estado", "estado": "escuchando"}
+{"seq": 2, "hora": "2026-11-06 03:20:33", "evento": "estado", "estado": "procesando", "texto": "dónde diez"}
+{"seq": 3, "hora": "2026-11-06 03:20:33", "evento": "orden", "estado": "sin_orden", "texto": "dónde diez", "comandos": [], "modo": "llm", "fuentes": ["dormir", "patrullar", "flexiones", "negar_cabeza", "levantarse"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 4, "hora": "2026-11-06 03:20:33", "evento": "estado", "estado": "escuchando"}
+{"seq": 5, "hora": "2026-11-06 03:20:44", "evento": "estado", "estado": "procesando", "texto": "ponte de pie"}
+{"seq": 6, "hora": "2026-11-06 03:20:44", "evento": "estado", "estado": "ejecutando", "texto": "ponte de pie", "comandos": ["levantarse"]}
+{"seq": 7, "hora": "2026-11-06 03:20:46", "evento": "orden", "estado": "completado", "texto": "ponte de pie", "comandos": ["levantarse"], "modo": "reglas", "fuentes": ["levantarse", "sentarse", "tumbarse"], "acciones": [{"comando": "levantarse", "params": {}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": ["levantarse"], "rechazo": null}}
+{"seq": 8, "hora": "2026-11-06 03:20:46", "evento": "estado", "estado": "escuchando"}
+{"seq": 9, "hora": "2026-11-06 03:20:49", "evento": "estado", "estado": "procesando", "texto": "no"}
+{"seq": 10, "hora": "2026-11-06 03:20:49", "evento": "orden", "estado": "sin_orden", "texto": "no", "comandos": [], "modo": "reglas", "fuentes": ["parar", "negar_cabeza", "dormir"], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": [], "rechazo": "orden ambigua en «no»: parar o negar_cabeza"}}
+{"seq": 11, "hora": "2026-11-06 03:20:49", "evento": "estado", "estado": "escuchando"}
+{"seq": 12, "hora": "2026-11-06 03:20:52", "evento": "estado", "estado": "procesando", "texto": "gira la derecha"}
+{"seq": 13, "hora": "2026-11-06 03:20:52", "evento": "estado", "estado": "ejecutando", "texto": "gira la derecha", "comandos": ["girar_derecha"]}
+{"seq": 14, "hora": "2026-11-06 03:20:57", "evento": "orden", "estado": "interrumpido", "texto": "gira la derecha", "comandos": ["girar_derecha"], "modo": "reglas", "fuentes": ["girar_derecha", "girar_izquierda", "retroceder"], "acciones": [{"comando": "girar_derecha", "params": {}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "interrumpido por parada"}}
+{"seq": 15, "hora": "2026-11-06 03:20:57", "evento": "estado", "estado": "escuchando"}
+{"seq": 16, "hora": "2026-11-06 03:20:58", "evento": "orden", "estado": "parada", "texto": "para", "comandos": [], "modo": "parada", "fuentes": [], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": ["parar"], "rechazo": null}}
+{"seq": 17, "hora": "2026-11-06 03:20:58", "evento": "estado", "estado": "escuchando"}
+{"seq": 18, "hora": "2026-11-06 03:21:02", "evento": "estado", "estado": "procesando", "texto": "siéntate"}
+{"seq": 19, "hora": "2026-11-06 03:21:02", "evento": "estado", "estado": "ejecutando", "texto": "siéntate", "comandos": ["sentarse"]}
+{"seq": 20, "hora": "2026-11-06 03:21:03", "evento": "orden", "estado": "completado", "texto": "siéntate", "comandos": ["sentarse"], "modo": "reglas", "fuentes": ["sentarse", "levantarse", "dormir"], "acciones": [{"comando": "sentarse", "params": {}}], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": ["sentarse"], "rechazo": null}}
+{"seq": 21, "hora": "2026-11-06 03:21:03", "evento": "estado", "estado": "escuchando"}
+{"seq": 22, "hora": "2026-11-06 03:21:13", "evento": "estado", "estado": "procesando", "texto": "salta"}
+{"seq": 23, "hora": "2026-11-06 03:21:14", "evento": "orden", "estado": "sin_orden", "texto": "salta", "comandos": [], "modo": "llm", "fuentes": ["girar_derecha", "girar_izquierda", "parar", "negar_cabeza", "sentarse"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 24, "hora": "2026-11-06 03:21:14", "evento": "estado", "estado": "escuchando"}
+{"seq": 25, "hora": "2026-11-06 03:21:18", "evento": "estado", "estado": "procesando", "texto": "y nobilísimo avanzados pasos"}
+{"seq": 26, "hora": "2026-11-06 03:21:34", "evento": "orden", "estado": "sin_orden", "texto": "y nobilísimo avanzados pasos", "comandos": [], "modo": "llm", "fuentes": ["avanzar", "patrullar", "flexiones", "negar_cabeza", "levantarse"], "acciones": [], "latencia_planificacion_s": 15.366, "resultado": {"ejecutadas": [], "rechazo": "número de pasos no entendido: «avanzados»"}}
+{"seq": 27, "hora": "2026-11-06 03:21:34", "evento": "estado", "estado": "escuchando"}
+{"seq": 28, "hora": "2026-11-06 03:21:34", "evento": "estado", "estado": "procesando", "texto": "veintitrés"}
+{"seq": 29, "hora": "2026-11-06 03:21:35", "evento": "orden", "estado": "sin_orden", "texto": "veintitrés", "comandos": [], "modo": "llm", "fuentes": ["flexiones", "avanzar", "girar_derecha", "trotar", "retroceder"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 30, "hora": "2026-11-06 03:21:35", "evento": "estado", "estado": "escuchando"}
+{"seq": 31, "hora": "2026-11-06 03:21:37", "evento": "orden", "estado": "parada", "texto": "para mí con imprenta y cuando", "comandos": [], "modo": "parada", "fuentes": [], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": ["parar"], "rechazo": null}}
+{"seq": 32, "hora": "2026-11-06 03:21:37", "evento": "estado", "estado": "escuchando"}
+{"seq": 33, "hora": "2026-11-06 03:21:39", "evento": "estado", "estado": "procesando", "texto": "animales"}
+{"seq": 34, "hora": "2026-11-06 03:21:40", "evento": "orden", "estado": "sin_orden", "texto": "animales", "comandos": [], "modo": "llm", "fuentes": ["flexiones", "avanzar", "trotar", "retroceder", "parar"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 35, "hora": "2026-11-06 03:21:40", "evento": "estado", "estado": "escuchando"}
+{"seq": 36, "hora": "2026-11-06 03:21:50", "evento": "estado", "estado": "procesando", "texto": "momento"}
+{"seq": 37, "hora": "2026-11-06 03:21:51", "evento": "orden", "estado": "sin_orden", "texto": "momento", "comandos": [], "modo": "llm", "fuentes": ["mover_cola", "estirarse", "parar", "sentarse", "negar_cabeza"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 38, "hora": "2026-11-06 03:21:51", "evento": "estado", "estado": "escuchando"}
+{"seq": 39, "hora": "2026-11-06 03:21:57", "evento": "estado", "estado": "procesando", "texto": "camina dos pasos"}
+{"seq": 40, "hora": "2026-11-06 03:21:57", "evento": "estado", "estado": "ejecutando", "texto": "camina dos pasos", "comandos": ["avanzar"]}
+{"seq": 41, "hora": "2026-11-06 03:21:58", "evento": "orden", "estado": "rechazado", "texto": "camina dos pasos", "comandos": ["avanzar"], "modo": "reglas", "fuentes": ["avanzar", "retroceder", "trotar"], "acciones": [{"comando": "avanzar", "params": {"pasos": 2}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "avanzar: movimiento no permitido por seguridad (parada=False, enlace=True, obstáculo=None cm, mínimo=25.0 cm)"}}
+{"seq": 42, "hora": "2026-11-06 03:21:58", "evento": "estado", "estado": "escuchando"}
+{"seq": 43, "hora": "2026-11-06 03:22:09", "evento": "estado", "estado": "procesando", "texto": "ponte de pie"}
+{"seq": 44, "hora": "2026-11-06 03:22:09", "evento": "estado", "estado": "ejecutando", "texto": "ponte de pie", "comandos": ["levantarse"]}
+{"seq": 45, "hora": "2026-11-06 03:22:11", "evento": "orden", "estado": "completado", "texto": "ponte de pie", "comandos": ["levantarse"], "modo": "reglas", "fuentes": ["levantarse", "sentarse", "tumbarse"], "acciones": [{"comando": "levantarse", "params": {}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": ["levantarse"], "rechazo": null}}
+{"seq": 46, "hora": "2026-11-06 03:22:11", "evento": "estado", "estado": "escuchando"}
+{"seq": 47, "hora": "2026-11-06 03:22:14", "evento": "estado", "estado": "procesando", "texto": "camina dos pasos"}
+{"seq": 48, "hora": "2026-11-06 03:22:14", "evento": "estado", "estado": "ejecutando", "texto": "camina dos pasos", "comandos": ["avanzar"]}
+{"seq": 49, "hora": "2026-11-06 03:22:18", "evento": "orden", "estado": "completado", "texto": "camina dos pasos", "comandos": ["avanzar"], "modo": "reglas", "fuentes": ["avanzar", "retroceder", "trotar"], "acciones": [{"comando": "avanzar", "params": {"pasos": 2}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": ["avanzar"], "rechazo": null}}
+{"seq": 50, "hora": "2026-11-06 03:22:18", "evento": "estado", "estado": "escuchando"}
+{"seq": 51, "hora": "2026-11-06 03:22:19", "evento": "estado", "estado": "procesando", "texto": "bueno"}
+{"seq": 52, "hora": "2026-11-06 03:22:19", "evento": "orden", "estado": "sin_orden", "texto": "bueno", "comandos": [], "modo": "llm", "fuentes": [], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": [], "rechazo": "ninguna ficha se parece a la frase (LLM no consultado)"}}
+{"seq": 53, "hora": "2026-11-06 03:22:19", "evento": "estado", "estado": "escuchando"}
+{"seq": 54, "hora": "2026-11-06 03:22:29", "evento": "estado", "estado": "procesando", "texto": "pero"}
+{"seq": 55, "hora": "2026-11-06 03:22:29", "evento": "orden", "estado": "sin_orden", "texto": "pero", "comandos": [], "modo": "llm", "fuentes": [], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": [], "rechazo": "ninguna ficha se parece a la frase (LLM no consultado)"}}
+{"seq": 56, "hora": "2026-11-06 03:22:29", "evento": "estado", "estado": "escuchando"}
+{"seq": 57, "hora": "2026-11-06 03:22:31", "evento": "estado", "estado": "procesando", "texto": "aplica a cualquier"}
+{"seq": 58, "hora": "2026-11-06 03:22:31", "evento": "orden", "estado": "sin_orden", "texto": "aplica a cualquier", "comandos": [], "modo": "llm", "fuentes": ["parar", "girar_izquierda", "levantarse", "tumbarse", "patrullar"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 59, "hora": "2026-11-06 03:22:32", "evento": "estado", "estado": "escuchando"}
+{"seq": 60, "hora": "2026-11-06 03:22:36", "evento": "estado", "estado": "procesando", "texto": "grafismo moverse a su madre"}
+{"seq": 61, "hora": "2026-11-06 03:22:50", "evento": "orden", "estado": "sin_orden", "texto": "grafismo moverse a su madre", "comandos": [], "modo": "llm", "fuentes": ["mover_cola", "retroceder", "levantarse", "patrullar", "trotar"], "acciones": [], "latencia_planificacion_s": 12.977, "resultado": {"ejecutadas": [], "rechazo": "compuerta: el modelo propuso «patrullar» pero la frase no tiene ninguna palabra relacionada con ese comando"}}
+{"seq": 62, "hora": "2026-11-06 03:22:50", "evento": "estado", "estado": "escuchando"}
+{"seq": 63, "hora": "2026-11-06 03:22:51", "evento": "estado", "estado": "procesando", "texto": "la cabeza"}
+{"seq": 64, "hora": "2026-11-06 03:22:52", "evento": "orden", "estado": "sin_orden", "texto": "la cabeza", "comandos": [], "modo": "reglas", "fuentes": ["dormir", "negar_cabeza", "ladear_cabeza"], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": [], "rechazo": "orden ambigua en «la cabeza»: dormir o negar_cabeza"}}
+{"seq": 65, "hora": "2026-11-06 03:22:52", "evento": "estado", "estado": "escuchando"}
+{"seq": 66, "hora": "2026-11-06 03:22:52", "evento": "estado", "estado": "procesando", "texto": "atravesó admitir"}
+{"seq": 67, "hora": "2026-11-06 03:23:00", "evento": "orden", "estado": "sin_orden", "texto": "atravesó admitir", "comandos": [], "modo": "llm", "fuentes": ["retroceder", "dormir", "estirarse", "tumbarse_patas_adelante", "ladear_cabeza"], "acciones": [], "latencia_planificacion_s": 7.379, "resultado": {"ejecutadas": [], "rechazo": "el modelo no encontró un comando para esa orden"}}
+{"seq": 68, "hora": "2026-11-06 03:23:00", "evento": "estado", "estado": "escuchando"}
+{"seq": 69, "hora": "2026-11-06 03:23:01", "evento": "estado", "estado": "procesando", "texto": "besando que estarán siempre"}
+{"seq": 70, "hora": "2026-11-06 03:23:02", "evento": "orden", "estado": "sin_orden", "texto": "besando que estarán siempre", "comandos": [], "modo": "llm", "fuentes": ["sentarse", "dormir", "estirarse", "patrullar", "tumbarse_patas_adelante"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 71, "hora": "2026-11-06 03:23:02", "evento": "estado", "estado": "escuchando"}
+{"seq": 72, "hora": "2026-11-06 03:23:03", "evento": "estado", "estado": "procesando", "texto": "el que habla del alma mueve la cabeza a la derecha y luego la izquierda"}
+{"seq": 73, "hora": "2026-11-06 03:23:04", "evento": "orden", "estado": "sin_orden", "texto": "el que habla del alma mueve la cabeza a la derecha y luego la izquierda", "comandos": [], "modo": "reglas", "fuentes": ["girar_derecha", "negar_cabeza", "ladear_cabeza"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "orden ambigua en «el que habla del alma mueve la cabeza a la derecha»: girar_derecha o negar_cabeza"}}
+{"seq": 74, "hora": "2026-11-06 03:23:04", "evento": "estado", "estado": "escuchando"}
+{"seq": 75, "hora": "2026-11-06 03:23:05", "evento": "estado", "estado": "procesando", "texto": "estás trabajando ahora"}
+{"seq": 76, "hora": "2026-11-06 03:23:06", "evento": "orden", "estado": "sin_orden", "texto": "estás trabajando ahora", "comandos": [], "modo": "llm", "fuentes": ["tumbarse_patas_adelante", "sentarse", "dormir", "estirarse", "trotar"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 77, "hora": "2026-11-06 03:23:06", "evento": "estado", "estado": "escuchando"}
+{"seq": 78, "hora": "2026-11-06 03:23:06", "evento": "estado", "estado": "procesando", "texto": "más"}
+{"seq": 79, "hora": "2026-11-06 03:23:06", "evento": "orden", "estado": "sin_orden", "texto": "más", "comandos": [], "modo": "llm", "fuentes": [], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": [], "rechazo": "ninguna ficha se parece a la frase (LLM no consultado)"}}
+{"seq": 80, "hora": "2026-11-06 03:23:06", "evento": "estado", "estado": "escuchando"}
+{"seq": 81, "hora": "2026-11-06 03:23:07", "evento": "orden", "estado": "parada", "texto": "para los piensan los peligrosas peligrosos", "comandos": [], "modo": "parada", "fuentes": [], "acciones": [], "latencia_planificacion_s": 0.0, "resultado": {"ejecutadas": ["parar"], "rechazo": null}}
+{"seq": 82, "hora": "2026-11-06 03:23:07", "evento": "estado", "estado": "escuchando"}
+{"seq": 83, "hora": "2026-11-06 03:23:09", "evento": "estado", "estado": "procesando", "texto": "operaba bajo"}
+{"seq": 84, "hora": "2026-11-06 03:23:10", "evento": "orden", "estado": "sin_orden", "texto": "operaba bajo", "comandos": [], "modo": "llm", "fuentes": ["flexiones", "estirarse", "mover_cola", "levantarse", "tumbarse_patas_adelante"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 85, "hora": "2026-11-06 03:23:10", "evento": "estado", "estado": "escuchando"}
+{"seq": 86, "hora": "2026-11-06 03:23:11", "evento": "estado", "estado": "procesando", "texto": "entera"}
+{"seq": 87, "hora": "2026-11-06 03:23:12", "evento": "orden", "estado": "sin_orden", "texto": "entera", "comandos": [], "modo": "llm", "fuentes": ["tumbarse_patas_adelante", "parar", "sentarse", "dormir", "levantarse"], "acciones": [], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "compuerta: ninguna palabra de la frase se relaciona con un comando (LLM no consultado)"}}
+{"seq": 88, "hora": "2026-11-06 03:23:12", "evento": "estado", "estado": "escuchando"}
+{"seq": 89, "hora": "2026-11-06 03:23:15", "evento": "estado", "estado": "procesando", "texto": "vuelve la cabeza a la izquierda y a la derecha"}
+{"seq": 90, "hora": "2026-11-06 03:23:15", "evento": "estado", "estado": "ejecutando", "texto": "vuelve la cabeza a la izquierda y a la derecha", "comandos": ["girar_izquierda", "girar_derecha"]}
+{"seq": 91, "hora": "2026-11-06 03:23:16", "evento": "orden", "estado": "rechazado", "texto": "vuelve la cabeza a la izquierda y a la derecha", "comandos": ["girar_izquierda", "girar_derecha"], "modo": "reglas", "fuentes": ["girar_izquierda", "negar_cabeza", "ladear_cabeza", "girar_derecha", "retroceder", "dormir"], "acciones": [{"comando": "girar_izquierda", "params": {}}, {"comando": "girar_derecha", "params": {}}], "latencia_planificacion_s": 0.001, "resultado": {"ejecutadas": [], "rechazo": "girar_izquierda: movimiento no permitido por seguridad (parada=False, enlace=True, obstáculo=None cm, mínimo=25.0 cm)"}}
+{"seq": 92, "hora": "2026-11-06 03:23:16", "evento": "estado", "estado": "escuchando"}

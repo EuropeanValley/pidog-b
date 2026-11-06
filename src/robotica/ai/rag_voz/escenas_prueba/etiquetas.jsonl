@@ -1,0 +1,10 @@
+{"archivo": "vacio/001.jpg", "etiqueta": "vacio", "nota": "", "postura": "de_pie", "cabeza_ordenada": -50.0, "cabeza_libreria": [0, 0, -50], "ultrasonido": {"mediana": 105.82, "min": 105.5, "max": 106.27, "validas": 5, "total": 5}}
+{"archivo": "obstaculo/001.jpg", "etiqueta": "obstaculo", "nota": "", "postura": "de_pie", "cabeza_ordenada": 0.0, "cabeza_libreria": [0, 0, 0], "ultrasonido": {"mediana": 14.52, "min": 14.5, "max": 14.54, "validas": 5, "total": 5}}
+{"archivo": "libre/001.jpg", "etiqueta": "libre", "nota": "", "postura": "de_pie", "cabeza_ordenada": 0.0, "cabeza_libreria": [0, 0, 0], "ultrasonido": {"mediana": 165.74, "min": 165.71, "max": 166.79, "validas": 5, "total": 5}}
+{"archivo": "obstaculo/002.jpg", "etiqueta": "obstaculo", "nota": "", "postura": "de_pie", "cabeza_ordenada": -30.0, "cabeza_libreria": [0, 0, -30], "ultrasonido": {"mediana": 16.89, "min": 16.87, "max": 46.74, "validas": 5, "total": 5}}
+{"archivo": "obstaculo/003.jpg", "etiqueta": "obstaculo", "nota": "", "postura": "de_pie", "cabeza_ordenada": 0.0, "cabeza_libreria": [0, 0, 0], "ultrasonido": {"mediana": 36.59, "min": 19.43, "max": 36.62, "validas": 5, "total": 5}}
+{"archivo": "libre/002.jpg", "etiqueta": "libre", "nota": "", "postura": "de_pie", "cabeza_ordenada": 0.0, "cabeza_libreria": [0, 0, 0], "ultrasonido": {"mediana": 128.69, "min": 128.23, "max": 139.38, "validas": 5, "total": 5}}
+{"archivo": "libre/003.jpg", "etiqueta": "libre", "nota": "", "postura": "de_pie", "cabeza_ordenada": 0.0, "cabeza_libreria": [0, 0, 0], "ultrasonido": {"mediana": 198.34, "min": 198.28, "max": 220.44, "validas": 5, "total": 5}}
+{"archivo": "vacio/002.jpg", "etiqueta": "vacio", "nota": "", "postura": "de_pie", "cabeza_ordenada": -50.0, "cabeza_libreria": [0, 0, -50], "ultrasonido": {"mediana": 108.21, "min": 108.21, "max": 108.21, "validas": 1, "total": 5}}
+{"archivo": "vacio/003.jpg", "etiqueta": "vacio", "nota": "", "postura": "de_pie", "cabeza_ordenada": -50.0, "cabeza_libreria": [0, 0, -50], "ultrasonido": {"mediana": 99.48, "min": 99.48, "max": 99.92, "validas": 5, "total": 5}}
+

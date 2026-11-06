@@ -1,0 +1,210 @@
+[
+{
+"texto": "quiero que camines hacia delante",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "avanza un poquito",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "anda dos pasos",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "ve para adelante",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "retrocede tres pasos",
+"esperado": [
+"retroceder"
+]
+},
+{
+"texto": "echa marcha atrás",
+"esperado": [
+"retroceder"
+]
+},
+{
+"texto": "gira a la izquierda cuatro pasos",
+"esperado": [
+"girar_izquierda"
+]
+},
+{
+"texto": "dobla a la derecha",
+"esperado": [
+"girar_derecha"
+]
+},
+{
+"texto": "siéntate ya",
+"esperado": [
+"sentarse"
+]
+},
+{
+"texto": "quiero que te tumbes",
+"esperado": [
+"tumbarse"
+]
+},
+{
+"texto": "ponte de pie",
+"esperado": [
+"levantarse"
+]
+},
+{
+"texto": "levántate por favor",
+"esperado": [
+"levantarse"
+]
+},
+{
+"texto": "mueve el rabo",
+"esperado": [
+"mover_cola"
+]
+},
+{
+"texto": "estira el cuerpo",
+"esperado": [
+"estirarse"
+]
+},
+{
+"texto": "sacude la cabeza",
+"esperado": [
+"negar_cabeza"
+]
+},
+{
+"texto": "pon cara de curioso",
+"esperado": [
+"ladear_cabeza"
+]
+},
+{
+"texto": "trota un poco",
+"esperado": [
+"trotar"
+]
+},
+{
+"texto": "duerme",
+"esperado": [
+"dormir"
+]
+},
+{
+"texto": "haz una flexión",
+"esperado": [
+"flexiones"
+]
+},
+{
+"texto": "avanza y luego para",
+"esperado": [
+"avanzar",
+"parar"
+]
+},
+{
+"texto": "levántate camina dos pasos y siéntate",
+"esperado": [
+"levantarse",
+"avanzar",
+"sentarse"
+]
+},
+{
+"texto": "siéntate, mueve la cola y túmbate",
+"esperado": [
+"sentarse",
+"mover_cola",
+"tumbarse"
+]
+},
+{
+"texto": "camina hacia delante y gira a la izquierda",
+"esperado": [
+"avanzar",
+"girar_izquierda"
+]
+},
+{
+"texto": "dime qué hay detrás de la puerta",
+"esperado": []
+},
+{
+"texto": "la silla está a la izquierda",
+"esperado": []
+},
+{
+"texto": "mi hermano se sentó en el sofá",
+"esperado": []
+},
+{
+"texto": "el perro de mi vecino ladra mucho",
+"esperado": []
+},
+{
+"texto": "pasa la sal",
+"esperado": []
+},
+{
+"texto": "qué hora es",
+"esperado": []
+},
+{
+"texto": "sube el volumen",
+"esperado": []
+},
+{
+"texto": "cuántas patas tienes",
+"esperado": []
+},
+{
+"texto": "estoy cansado de caminar",
+"esperado": []
+},
+{
+"texto": "hoy me tumbé en la playa",
+"esperado": []
+},
+{
+"texto": "canta una canción",
+"esperado": []
+},
+{
+"texto": "gracias",
+"esperado": []
+},
+{
+"texto": "ok perfecto",
+"esperado": []
+},
+{
+"texto": "tengo que irme a casa",
+"esperado": []
+},
+{
+"texto": "trae la pelota",
+"esperado": []
+},
+{
+"texto": "abre la puerta",
+"esperado": []
+}
+]
