@@ -79,7 +79,10 @@ BATTERY_LED1_V = 7.15        # HAT indicator: 1 LED above this, none below
 
 # Robot control
 PATROL_SCRIPT = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)), "patrol_caidafinal.py"
+    os.path.dirname(os.path.abspath(__file__)),
+    "..",
+    "mission",
+    "patrol_caidafinal.py",
 )
 REST_TIMEOUT_S = 30          # max time allowed for the lie-down helper
 WATCHDOG_ENABLED = True      # go to repose state when the API goes silent
