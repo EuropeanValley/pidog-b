@@ -16,7 +16,7 @@ from pidog.preset_actions import bark
 
 
 # Registro de estados
-API_ESTADOS = "http://10.150.9.45:8050/api/mission_status"
+API_ESTADOS = "http://10.150.9.87:8050/api/mission_status"
 CSV_ESTADOS = Path(__file__).resolve().with_name("estados_patrulla.csv")
 TIMEOUT_API = 2.0
 
