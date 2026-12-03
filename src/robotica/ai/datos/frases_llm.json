@@ -1,0 +1,95 @@
+[
+ {
+  "texto": "hazme una ronda de vigilancia por la habitación",
+  "esperado": [
+   "patrullar"
+  ]
+ },
+ {
+  "texto": "vigila un rato",
+  "esperado": [
+   "patrullar"
+  ]
+ },
+ {
+  "texto": "quiero que des tres pasos hacia delante",
+  "esperado": [
+   "avanzar"
+  ]
+ },
+ {
+  "texto": "oye perro, ¿puedes sentarte un momento?",
+  "esperado": [
+   "sentarse"
+  ]
+ },
+ {
+  "texto": "ponte de pie y luego ve hacia atrás dos pasos",
+  "esperado": [
+   "levantarse",
+   "retroceder"
+  ]
+ },
+ {
+  "texto": "gira un poco a la izquierda",
+  "esperado": [
+   "girar_izquierda"
+  ]
+ },
+ {
+  "texto": "mueve el rabo que estás contento",
+  "esperado": [
+   "mover_cola"
+  ]
+ },
+ {
+  "texto": "échate en el suelo",
+  "esperado": [
+   "tumbarse"
+  ]
+ },
+ {
+  "texto": "haz como que dices que no",
+  "esperado": [
+   "negar_cabeza"
+  ]
+ },
+ {
+  "texto": "camina despacio",
+  "esperado": [
+   "avanzar"
+  ]
+ },
+ {
+  "texto": "cuéntame un chiste",
+  "esperado": []
+ },
+ {
+  "texto": "qué hora es",
+  "esperado": []
+ },
+ {
+  "texto": "dime qué hay a la derecha de la mesa",
+  "esperado": []
+ },
+ {
+  "texto": "hola qué tal",
+  "esperado": []
+ },
+ {
+  "texto": "daniela",
+  "esperado": []
+ },
+ {
+  "texto": "bueno de mentiras",
+  "esperado": []
+ },
+ {
+  "texto": "del tercer gente tiene cosas de la cosa algo",
+  "esperado": []
+ },
+ {
+  "texto": "la",
+  "esperado": []
+ }
+]

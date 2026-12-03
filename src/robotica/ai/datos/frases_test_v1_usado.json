@@ -1,0 +1,239 @@
+[
+{
+"texto": "camina un poco",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "ve hacia delante despacio",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "quiero que avances cinco pasos",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "da cuatro pasos hacia delante",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "marcha",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "ve hacia atrás",
+"esperado": [
+"retroceder"
+]
+},
+{
+"texto": "anda marcha atrás",
+"esperado": [
+"retroceder"
+]
+},
+{
+"texto": "da dos pasos atrás",
+"esperado": [
+"retroceder"
+]
+},
+{
+"texto": "dobla a la izquierda",
+"esperado": [
+"girar_izquierda"
+]
+},
+{
+"texto": "vuelta a la derecha",
+"esperado": [
+"girar_derecha"
+]
+},
+{
+"texto": "gira hacia tu izquierda",
+"esperado": [
+"girar_izquierda"
+]
+},
+{
+"texto": "ve a la derecha",
+"esperado": [
+"girar_derecha"
+]
+},
+{
+"texto": "quiero que te sientes",
+"esperado": [
+"sentarse"
+]
+},
+{
+"texto": "ponte sentado",
+"esperado": [
+"sentarse"
+]
+},
+{
+"texto": "acuéstate",
+"esperado": [
+"tumbarse"
+]
+},
+{
+"texto": "al suelo",
+"esperado": [
+"tumbarse"
+]
+},
+{
+"texto": "arriba",
+"esperado": [
+"levantarse"
+]
+},
+{
+"texto": "ponte en pie",
+"esperado": [
+"levantarse"
+]
+},
+{
+"texto": "incorpórate",
+"esperado": [
+"levantarse"
+]
+},
+{
+"texto": "menea la cola",
+"esperado": [
+"mover_cola"
+]
+},
+{
+"texto": "agita el rabo",
+"esperado": [
+"mover_cola"
+]
+},
+{
+"texto": "desperézate",
+"esperado": [
+"estirarse"
+]
+},
+{
+"texto": "di que no",
+"esperado": [
+"negar_cabeza"
+]
+},
+{
+"texto": "inclina la cabeza",
+"esperado": [
+"ladear_cabeza"
+]
+},
+{
+"texto": "trota",
+"esperado": [
+"trotar"
+]
+},
+{
+"texto": "corre más rápido",
+"esperado": [
+"trotar"
+]
+},
+{
+"texto": "echa una siesta",
+"esperado": [
+"dormir"
+]
+},
+{
+"texto": "a dormir",
+"esperado": [
+"dormir"
+]
+},
+{
+"texto": "camina y luego gira a la derecha",
+"esperado": [
+"avanzar",
+"girar_derecha"
+]
+},
+{
+"texto": "siéntate y mueve la cola",
+"esperado": [
+"sentarse",
+"mover_cola"
+]
+},
+{
+"texto": "levántate, avanza dos pasos y túmbate",
+"esperado": [
+"levantarse",
+"avanzar",
+"tumbarse"
+]
+},
+{
+"texto": "retrocede y gira a la izquierda",
+"esperado": [
+"retroceder",
+"girar_izquierda"
+]
+},
+{
+"texto": "ladra",
+"esperado": []
+},
+{
+"texto": "dame la pata",
+"esperado": []
+},
+{
+"texto": "vete a la cocina",
+"esperado": []
+},
+{
+"texto": "sube las escaleras",
+"esperado": []
+},
+{
+"texto": "cuál es la capital de Francia",
+"esperado": []
+},
+{
+"texto": "pon música",
+"esperado": []
+},
+{
+"texto": "hola qué tal",
+"esperado": []
+},
+{
+"texto": "salta por la ventana",
+"esperado": []
+},
+{
+"texto": "mañana hace sol",
+"esperado": []
+},
+{
+"texto": "tráeme la pelota",
+"esperado": []
+}
+]
