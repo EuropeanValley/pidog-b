@@ -86,7 +86,8 @@ PATROL_SCRIPT = os.path.join(
 )
 REST_TIMEOUT_S = 30          # max time allowed for the lie-down helper
 WATCHDOG_ENABLED = True      # go to repose state when the API goes silent
-WATCHDOG_TIMEOUT_S = 15.0    # seconds without any API/dashboard request
+WATCHDOG_TIMEOUT_S = 2.0     # seconds without any API/dashboard request (reto: <=2 s)
+WATCHDOG_POLL_S = 0.2        # how often the watchdog checks for silence
 
 # --------------------------------------------------------------------------
 # Shared state (thread-safe)
@@ -366,13 +367,17 @@ def watchdog_worker():
     """If the API goes silent for WATCHDOG_TIMEOUT_S, lie the robot down.
     Armed after the first request, so starting the script alone never moves
     the robot. Does nothing while the robot is already known to be at rest."""
+    fired_for = None  # _last_activity value that already triggered a stop
     while True:
-        time.sleep(1.0)
-        if not WATCHDOG_ENABLED or _last_activity is None or _robot_state == "rest":
+        time.sleep(WATCHDOG_POLL_S)
+        last = _last_activity
+        if (not WATCHDOG_ENABLED or last is None or _robot_state == "rest"
+                or last == fired_for or _robot_lock.locked()):
             continue
-        idle = time.monotonic() - _last_activity
+        idle = time.monotonic() - last
         if idle > WATCHDOG_TIMEOUT_S:
-            stop_to_rest(f"API disconnected: no requests for {idle:.0f} s")
+            fired_for = last  # once per silence; a new request re-arms it
+            stop_to_rest(f"API disconnected: no requests for {idle:.1f} s")
 
 
 @atexit.register

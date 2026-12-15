@@ -7,8 +7,8 @@ Escribir el procedimiento **realmente seguido** para volver a preparar otra tarj
 3. Conexión y alimentación segura de la Robot HAT: `HAT instalado, da alimentación a la Raspberry por cable o con la batería del robot`.
 4. Entorno Python, dependencias fijadas y origen de librerías SunFounder: `A día 05/11/2026, se usan las dependecias y la versión de Python instaladas por la guía oficial` [Link](https://docs.sunfounder.com/projects/pidog/en/latest/python/python_start/install_all_modules).
 5. Copia de `config/robot.example.toml` a `config/robot.local.toml`: `POR_COMPLETAR`.
-6. Comandos de arranque del robot y del panel: `A día 05/11/2026, usan los scripts de ejemplo proporcionados por la guía para probar las distintas partes del robot`.
-7. Comandos de parada y recuperación de errores: `POR_COMPLETAR`.
+6. Comandos de arranque del robot y del panel (15/12/2026): `pip install dash flask` y, en la Pi, `python3 src/robotica/iot/robot_dashboard.py`. Abrir `http://<ip-de-la-pi>:8050/` desde el portátil/móvil y pulsar *Start patrol*: el panel lanza [`patrol_caidafinal.py`](../src/robotica/mission/patrol_caidafinal.py). Antes, comprobar que `API_ESTADOS` en ese script apunta a la IP actual de la Pi y que la hora de la Pi es correcta (`timedatectl`).
+7. Comandos de parada y recuperación de errores: *Stop / Repose* en el panel o `curl -X POST http://<ip-de-la-pi>:8050/api/stop` (termina la patrulla y tumba al robot). Si se lanza la patrulla a mano (`python3 patrol_caidafinal.py`), `Ctrl+C` la termina y cierra `Pidog`. Si el panel muestra `error`, revisar la consola del servidor y volver a pulsar *Stop / Repose* antes de reiniciar.
 
 ## Comprobación tras instalar
 
