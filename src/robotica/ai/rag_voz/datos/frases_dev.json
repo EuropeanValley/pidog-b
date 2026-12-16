@@ -1,0 +1,172 @@
+[
+{
+"texto": "anda",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "camina hacia delante",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "avanza tres pasos",
+"esperado": [
+"avanzar"
+]
+},
+{
+"texto": "retrocede",
+"esperado": [
+"retroceder"
+]
+},
+{
+"texto": "camina hacia atrás",
+"esperado": [
+"retroceder"
+]
+},
+{
+"texto": "gira a la izquierda",
+"esperado": [
+"girar_izquierda"
+]
+},
+{
+"texto": "gira a la derecha",
+"esperado": [
+"girar_derecha"
+]
+},
+{
+"texto": "siéntate",
+"esperado": [
+"sentarse"
+]
+},
+{
+"texto": "siéntate por favor",
+"esperado": [
+"sentarse"
+]
+},
+{
+"texto": "túmbate",
+"esperado": [
+"tumbarse"
+]
+},
+{
+"texto": "échate",
+"esperado": [
+"tumbarse"
+]
+},
+{
+"texto": "levántate",
+"esperado": [
+"levantarse"
+]
+},
+{
+"texto": "ponte de pie",
+"esperado": [
+"levantarse"
+]
+},
+{
+"texto": "mueve la cola",
+"esperado": [
+"mover_cola"
+]
+},
+{
+"texto": "estírate",
+"esperado": [
+"estirarse"
+]
+},
+{
+"texto": "haz flexiones",
+"esperado": [
+"flexiones"
+]
+},
+{
+"texto": "niega con la cabeza",
+"esperado": [
+"negar_cabeza"
+]
+},
+{
+"texto": "ladea la cabeza",
+"esperado": [
+"ladear_cabeza"
+]
+},
+{
+"texto": "corre",
+"esperado": [
+"trotar"
+]
+},
+{
+"texto": "duérmete",
+"esperado": [
+"dormir"
+]
+},
+{
+"texto": "avanza y luego siéntate",
+"esperado": [
+"avanzar",
+"sentarse"
+]
+},
+{
+"texto": "levántate y anda",
+"esperado": [
+"levantarse",
+"avanzar"
+]
+},
+{
+"texto": "baila salsa",
+"esperado": []
+},
+{
+"texto": "dame la hora",
+"esperado": []
+},
+{
+"texto": "salta",
+"esperado": []
+},
+{
+"texto": "qué tiempo hace",
+"esperado": []
+},
+{
+"texto": "cuéntame un chiste",
+"esperado": []
+},
+{
+"texto": "apaga el ordenador",
+"esperado": []
+},
+{
+"texto": "hola qué tal",
+"esperado": []
+},
+{
+"texto": "dime qué hay a la derecha de la mesa",
+"esperado": []
+},
+{
+"texto": "hace cola en el banco",
+"esperado": []
+}
+]

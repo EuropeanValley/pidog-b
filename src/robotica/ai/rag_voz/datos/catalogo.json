@@ -1,0 +1,473 @@
+{
+ "version": 1,
+ "comandos": [
+  {
+   "id": "parar",
+   "accion": null,
+   "descripcion": "Detener inmediatamente cualquier movimiento del robot.",
+   "sinonimos": [
+    "para",
+    "parate",
+    "alto",
+    "stop",
+    "detente",
+    "basta",
+    "frena",
+    "quieto",
+    "no te muevas",
+    "pararse",
+    "parar"
+   ],
+   "requiere_postura": null,
+   "pone_postura": null,
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "body_stop() en pidog/pidog.py:531",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "levantarse",
+   "accion": "stand",
+   "descripcion": "Ponerse de pie sobre las cuatro patas.",
+   "sinonimos": [
+    "levantate",
+    "ponte de pie",
+    "arriba",
+    "de pie",
+    "levantarse",
+    "ponte en pie",
+    "incorporate",
+    "ponte recto"
+   ],
+   "requiere_postura": null,
+   "pone_postura": "de_pie",
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "sentarse",
+   "accion": "sit",
+   "descripcion": "Sentarse apoyando las patas traseras.",
+   "sinonimos": [
+    "sientate",
+    "sentarse",
+    "sentado",
+    "siéntate",
+    "ponte sentado",
+    "a sentarse",
+    "sienta"
+   ],
+   "requiere_postura": null,
+   "pone_postura": "sentado",
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "tumbarse",
+   "accion": "lie",
+   "descripcion": "Tumbarse en el suelo con el cuerpo apoyado.",
+   "sinonimos": [
+    "tumbate",
+    "echate",
+    "tumbarse",
+    "tumbado",
+    "acuestate",
+    "al suelo",
+    "ponte tumbado",
+    "lie",
+    "tirate al suelo"
+   ],
+   "requiere_postura": null,
+   "pone_postura": "tumbado",
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "tumbarse_patas_adelante",
+   "accion": "lie_with_hands_out",
+   "descripcion": "Tumbarse con las patas delanteras estiradas hacia delante.",
+   "sinonimos": [
+    "tumbate con las patas delanteras estiradas",
+    "echate con las patas estiradas",
+    "tumbarse con patas hacia delante",
+    "patas delanteras estiradas tumbado"
+   ],
+   "requiere_postura": null,
+   "pone_postura": "tumbado",
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": "tumbarse"
+  },
+  {
+   "id": "avanzar",
+   "accion": "forward",
+   "descripcion": "Caminar hacia delante, una pata cada vez.",
+   "sinonimos": [
+    "anda",
+    "andar",
+    "camina",
+    "caminar",
+    "avanza",
+    "avanzar",
+    "adelante",
+    "ve hacia delante",
+    "ve para adelante",
+    "marcha",
+    "da pasos",
+    "anda hacia delante",
+    "camina hacia delante",
+    "pa lante"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": null,
+   "movimiento": true,
+   "riesgo": "medio",
+   "params": {
+    "pasos": {
+     "min": 1,
+     "max": 10,
+     "default": 3
+    },
+    "velocidad": {
+     "min": 30,
+     "max": 98,
+     "default": 98
+    }
+   },
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "retroceder",
+   "accion": "backward",
+   "descripcion": "Caminar hacia atrás.",
+   "sinonimos": [
+    "retrocede",
+    "retroceder",
+    "atras",
+    "ve hacia atras",
+    "anda hacia atras",
+    "camina hacia atras",
+    "marcha atras",
+    "echate atras",
+    "da pasos atras",
+    "reversa"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": null,
+   "movimiento": true,
+   "riesgo": "medio",
+   "params": {
+    "pasos": {
+     "min": 1,
+     "max": 10,
+     "default": 3
+    },
+    "velocidad": {
+     "min": 30,
+     "max": 98,
+     "default": 98
+    }
+   },
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "girar_izquierda",
+   "accion": "turn_left",
+   "descripcion": "Girar hacia la izquierda mientras camina.",
+   "sinonimos": [
+    "gira a la izquierda",
+    "girar izquierda",
+    "gira izquierda",
+    "vuelta a la izquierda",
+    "dobla a la izquierda",
+    "ve a la izquierda",
+    "izquierda",
+    "a tu izquierda",
+    "hacia la izquierda"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": null,
+   "movimiento": true,
+   "riesgo": "medio",
+   "params": {
+    "pasos": {
+     "min": 1,
+     "max": 10,
+     "default": 3
+    },
+    "velocidad": {
+     "min": 30,
+     "max": 98,
+     "default": 98
+    }
+   },
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "girar_derecha",
+   "accion": "turn_right",
+   "descripcion": "Girar hacia la derecha mientras camina.",
+   "sinonimos": [
+    "gira a la derecha",
+    "girar derecha",
+    "gira derecha",
+    "vuelta a la derecha",
+    "dobla a la derecha",
+    "ve a la derecha",
+    "derecha",
+    "a tu derecha",
+    "hacia la derecha"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": null,
+   "movimiento": true,
+   "riesgo": "medio",
+   "params": {
+    "pasos": {
+     "min": 1,
+     "max": 10,
+     "default": 3
+    },
+    "velocidad": {
+     "min": 30,
+     "max": 98,
+     "default": 98
+    }
+   },
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "trotar",
+   "accion": "trot",
+   "descripcion": "Caminar más rápido moviendo las patas en diagonal (trote).",
+   "sinonimos": [
+    "trota",
+    "trotar",
+    "trote",
+    "corre",
+    "correr",
+    "ve mas rapido",
+    "anda mas rapido",
+    "camina rapido",
+    "galopa"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": null,
+   "movimiento": true,
+   "riesgo": "alto",
+   "params": {
+    "pasos": {
+     "min": 1,
+     "max": 6,
+     "default": 3
+    },
+    "velocidad": {
+     "min": 30,
+     "max": 100,
+     "default": 100
+    }
+   },
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "Riesgo alto: más rápido y menos estable; límites más bajos.",
+   "variante_de": null
+  },
+  {
+   "id": "estirarse",
+   "accion": "stretch",
+   "descripcion": "Estirar el cuerpo como un perro al despertar.",
+   "sinonimos": [
+    "estirate",
+    "estirarse",
+    "estira",
+    "desperezate",
+    "estiramiento",
+    "hacer estiramiento"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": null,
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "flexiones",
+   "accion": "push_up",
+   "descripcion": "Hacer una flexión: sube y baja el cuerpo.",
+   "sinonimos": [
+    "flexiones",
+    "haz flexiones",
+    "hacer flexiones",
+    "flexion",
+    "lagartijas",
+    "fondos",
+    "haz una flexion"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": null,
+   "movimiento": false,
+   "riesgo": "medio",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "Postura previa necesaria no confirmada en el robot.",
+   "variante_de": null
+  },
+  {
+   "id": "dormir",
+   "accion": "doze_off",
+   "descripcion": "Cabecear como si se durmiera estando sentado.",
+   "sinonimos": [
+    "duermete",
+    "dormir",
+    "a dormir",
+    "echa una siesta",
+    "cabecea",
+    "duerme",
+    "sueño",
+    "dormirse"
+   ],
+   "requiere_postura": [
+    "sentado"
+   ],
+   "pone_postura": null,
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "Postura previa 'sentado' deducida de la tabla de la demo (pitch -30 como sit).",
+   "variante_de": null
+  },
+  {
+   "id": "negar_cabeza",
+   "accion": "shake_head",
+   "descripcion": "Negar con la cabeza, de lado a lado.",
+   "sinonimos": [
+    "niega con la cabeza",
+    "di que no",
+    "negar",
+    "sacude la cabeza",
+    "mueve la cabeza de lado a lado",
+    "no con la cabeza",
+    "menea la cabeza"
+   ],
+   "requiere_postura": null,
+   "pone_postura": null,
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "ladear_cabeza",
+   "accion": "tilting_head",
+   "descripcion": "Ladear la cabeza como un perro curioso.",
+   "sinonimos": [
+    "ladea la cabeza",
+    "inclina la cabeza",
+    "cabeza ladeada",
+    "ladear la cabeza",
+    "pon cara de curioso",
+    "mira con curiosidad"
+   ],
+   "requiere_postura": null,
+   "pone_postura": null,
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "mover_cola",
+   "accion": "wag_tail",
+   "descripcion": "Mover la cola de un lado a otro.",
+   "sinonimos": [
+    "mueve la cola",
+    "menea la cola",
+    "mover cola",
+    "cola",
+    "agita la cola",
+    "mueve el rabo",
+    "contento"
+   ],
+   "requiere_postura": null,
+   "pone_postura": null,
+   "movimiento": false,
+   "riesgo": "bajo",
+   "params": {},
+   "fuente": "examples/2_function_demonstration.py:16-31 (lista de acciones de la librería)",
+   "nota": "",
+   "variante_de": null
+  },
+  {
+   "id": "patrullar",
+   "accion": "patrulla",
+   "descripcion": "Patrullar: avanzar, mirar a los lados y mover la cola, parándose si hay un obstáculo cerca, hasta que se diga para.",
+   "sinonimos": [
+    "patrulla",
+    "patrullar",
+    "haz la patrulla",
+    "haz una ronda",
+    "vigila",
+    "vigilar",
+    "haz una patrulla",
+    "ronda",
+    "a patrullar"
+   ],
+   "requiere_postura": [
+    "de_pie"
+   ],
+   "pone_postura": "de_pie",
+   "movimiento": true,
+   "riesgo": "alto",
+   "params": {},
+   "fuente": "examples/3_patrol.py (idea); aquí reimplementado con el validador",
+   "nota": "Dura como máximo PATRULLA_MAX_S segundos.",
+   "variante_de": null
+  }
+ ]
+}

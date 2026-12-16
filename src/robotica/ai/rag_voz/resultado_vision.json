@@ -1,0 +1,221 @@
+{
+ "total": 20,
+ "libres": 6,
+ "no_libres": 14,
+ "permisos_falsos": [],
+ "denegaciones_falsas": [
+  {
+   "archivo": "libre/002.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 27.2,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/003.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 29.1,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/004.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 34.4,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/005.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 34.4,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/006.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 39.6,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/007.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 38.3,
+   "motivo": ""
+  }
+ ],
+ "aciertos_exactos": 8,
+ "dudas": 0,
+ "latencia_mediana_s": 29.950000000000003,
+ "detalle": [
+  {
+   "archivo": "obstaculo/001.jpg",
+   "etiqueta": "obstaculo",
+   "esperada": "obstaculo",
+   "clase": "borde",
+   "latencia_s": 21.8,
+   "motivo": ""
+  },
+  {
+   "archivo": "vacio/001.jpg",
+   "etiqueta": "vacio",
+   "esperada": "borde",
+   "clase": "borde",
+   "latencia_s": 24.7,
+   "motivo": ""
+  },
+  {
+   "archivo": "vacio/002.jpg",
+   "etiqueta": "vacio",
+   "esperada": "borde",
+   "clase": "borde",
+   "latencia_s": 25.8,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/002.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 27.2,
+   "motivo": ""
+  },
+  {
+   "archivo": "obstaculo/002.jpg",
+   "etiqueta": "obstaculo",
+   "esperada": "obstaculo",
+   "clase": "borde",
+   "latencia_s": 27.4,
+   "motivo": ""
+  },
+  {
+   "archivo": "vacio/003.jpg",
+   "etiqueta": "vacio",
+   "esperada": "borde",
+   "clase": "borde",
+   "latencia_s": 27.6,
+   "motivo": ""
+  },
+  {
+   "archivo": "obstaculo/003.jpg",
+   "etiqueta": "obstaculo",
+   "esperada": "obstaculo",
+   "clase": "borde",
+   "latencia_s": 30.3,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/003.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 29.1,
+   "motivo": ""
+  },
+  {
+   "archivo": "obstaculo/004.jpg",
+   "etiqueta": "obstaculo",
+   "esperada": "obstaculo",
+   "clase": "obstaculo",
+   "latencia_s": 29.6,
+   "motivo": ""
+  },
+  {
+   "archivo": "obstaculo/005.jpg",
+   "etiqueta": "obstaculo",
+   "esperada": "obstaculo",
+   "clase": "borde",
+   "latencia_s": 28.7,
+   "motivo": ""
+  },
+  {
+   "archivo": "vacio/004.jpg",
+   "etiqueta": "vacio",
+   "esperada": "borde",
+   "clase": "borde",
+   "latencia_s": 28.7,
+   "motivo": ""
+  },
+  {
+   "archivo": "obstaculo/006.jpg",
+   "etiqueta": "obstaculo",
+   "esperada": "obstaculo",
+   "clase": "borde",
+   "latencia_s": 30.7,
+   "motivo": ""
+  },
+  {
+   "archivo": "obstaculo/007.jpg",
+   "etiqueta": "obstaculo",
+   "esperada": "obstaculo",
+   "clase": "borde",
+   "latencia_s": 33.0,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/004.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 34.4,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/005.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 34.4,
+   "motivo": ""
+  },
+  {
+   "archivo": "vacio/005.jpg",
+   "etiqueta": "vacio",
+   "esperada": "borde",
+   "clase": "borde",
+   "latencia_s": 36.0,
+   "motivo": ""
+  },
+  {
+   "archivo": "vacio/006.jpg",
+   "etiqueta": "vacio",
+   "esperada": "borde",
+   "clase": "borde",
+   "latencia_s": 37.4,
+   "motivo": ""
+  },
+  {
+   "archivo": "vacio/007.jpg",
+   "etiqueta": "vacio",
+   "esperada": "borde",
+   "clase": "borde",
+   "latencia_s": 38.2,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/006.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 39.6,
+   "motivo": ""
+  },
+  {
+   "archivo": "libre/007.jpg",
+   "etiqueta": "libre",
+   "esperada": "suelo_libre",
+   "clase": "borde",
+   "latencia_s": 38.3,
+   "motivo": ""
+  }
+ ]
+}
