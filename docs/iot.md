@@ -15,7 +15,7 @@ Navegador ──GET cada 1 s (Dash)──▶ Flask :8050 en la Pi ──lanza/te
 | --- | --- | --- | --- | --- |
 | Estado de misión y enlace | Robot → interfaz | `POST /api/mission_status {"status"}`; el panel añade la hora (HH:MM:SS) | Por cambio de estado; panel refresca cada 1 s | JSON sin `status` → 400. La patrulla usa timeout de 2 s y sigue si falla el envío. Indicador de conexión: **no implementado**. |
 | Distancia frontal | Robot → interfaz | — | — | **No implementado:** la distancia no se envía al panel. |
-| IA local y API externa | Robot → interfaz | `POST /api/local_ai`, `POST /api/external_ai` | Por evento | Endpoints listos; ningún componente les envía datos todavía. |
+| IA local y API externa | Robot → interfaz | `POST /api/local_ai`, `POST /api/external_ai` | Por evento | El asistente (`asistente.py --panel`) envía la orden y su estado a `local_ai`, y la clase de Qwen2.5-VL o `error: <motivo>` a `external_ai`. 249 envíos registrados en `panel_log.jsonl`, todos con HTTP 2xx. |
 | Temperatura y batería | Pi → interfaz | °C (sysfs), V (ADC A4 de la HAT) | 1 s / 2 s | `None` → el panel muestra `N/A`. |
 | Inicio supervisado | Interfaz → robot | Botón *Start patrol* o `POST /api/start_mission` | Por evento | Rechaza si ya hay patrulla o otra acción en curso (409). Sin autenticación. |
 | Parada | Interfaz → robot | Botón *Stop / Repose* o `POST /api/stop` | Por evento | SIGINT → SIGTERM → SIGKILL a la patrulla y `stop_and_lie()`. |
